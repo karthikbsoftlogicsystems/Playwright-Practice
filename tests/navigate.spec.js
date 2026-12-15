@@ -29,7 +29,7 @@ test('Test radio button',async({page})=>{
    await page.pause()
 });
 
-test.only('Test checkbox',async({page})=>{
+test('Test checkbox',async({page})=>{
     const web = "https://www.tutorialspoint.com/selenium/practice/check-box.php"
     await page.goto(web)
     const chkbox = page.locator("#c_bs_1")

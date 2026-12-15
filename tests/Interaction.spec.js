@@ -27,7 +27,7 @@ test('Mouse Hover Action',async({page})=>{
     console.log(msg)
 });
 
-test.only('File Upload Action',async({page})=>{
+test('File Upload Action',async({page})=>{
    const web = 'https://www.tutorialspoint.com/selenium/practice/upload-download.php'
    await page.goto(web)
    await page.locator('#uploadFile')

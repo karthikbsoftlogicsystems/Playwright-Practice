@@ -12,7 +12,7 @@ test('Page URL assertion',async({page})=>{
     await expect(page).toHaveURL(/INVENTORY/i)
 });
 
-test.only('Page Title Assertion',async({page})=>{
+test('Page Title Assertion',async({page})=>{
     await page.goto('https://www.tutorialspoint.com/selenium/practice/text-box.php')
     await page.getByRole('link',{name:'Check Box'}).click()
     await expect(page).toHaveTitle('Selenium Practice - Check Box')
