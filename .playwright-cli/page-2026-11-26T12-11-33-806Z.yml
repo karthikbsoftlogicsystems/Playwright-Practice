@@ -1,0 +1,42 @@
+- generic [ref=e2]:
+  - banner [ref=e3]:
+    - link:
+      - /url: https://demoqa.com
+  - generic [ref=e6]:
+    - generic [ref=e9]:
+      - generic [ref=e10]: Elements
+      - generic [ref=e22]: Forms
+      - generic [ref=e35]: Alerts, Frame & Windows
+      - generic [ref=e47]: Widgets
+      - generic [ref=e60]:
+        - generic [ref=e61] [cursor=pointer]: Interactions
+        - list [ref=e73]:
+          - listitem [ref=e74] [cursor=pointer]:
+            - link "Sortable" [ref=e75]:
+              - /url: /sortable
+          - listitem [ref=e78] [cursor=pointer]:
+            - link "Selectable" [ref=e79]:
+              - /url: /selectable
+          - listitem [ref=e82] [cursor=pointer]:
+            - link "Resizable" [ref=e83]:
+              - /url: /resizable
+          - listitem [ref=e86] [cursor=pointer]:
+            - link "Droppable" [ref=e87]:
+              - /url: /droppable
+          - listitem [ref=e90] [cursor=pointer]:
+            - link "Dragabble" [ref=e91]:
+              - /url: /dragabble
+      - generic [ref=e94]: Book Store Application
+    - generic [ref=e107]:
+      - heading "Droppable" [level=1] [ref=e108]
+      - tablist [ref=e109]:
+        - tab "Simple" [selected] [ref=e110] [cursor=pointer]
+        - tab "Accept" [ref=e111] [cursor=pointer]
+        - tab "Prevent Propogation" [ref=e112] [cursor=pointer]
+        - tab "Revert Draggable" [ref=e113] [cursor=pointer]
+      - tabpanel "Simple" [ref=e115]:
+        - generic [ref=e116]:
+          - generic [ref=e117]: Drag Me
+          - paragraph [ref=e119]: Drop Here
+  - contentinfo [ref=e126]:
+    - generic [ref=e127]: © 2013-2026 TOOLSQA.COM | ALL RIGHTS RESERVED.

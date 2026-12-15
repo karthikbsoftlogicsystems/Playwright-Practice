@@ -1,0 +1,61 @@
+- generic [active] [ref=e1]:
+  - banner [ref=e3]:
+    - link [ref=e5] [cursor=pointer]:
+      - /url: https://www.tutorialspoint.com
+    - heading "Selenium - Automation Practice Form" [level=1] [ref=e25]
+    - link "Selenium Tutorial" [ref=e27] [cursor=pointer]:
+      - /url: /selenium/index.htm
+  - main [ref=e28]:
+    - generic [ref=e30]:
+      - generic [ref=e32]:
+        - generic [ref=e33]:
+          - heading [level=2] [ref=e34]:
+            - button "Elements" [ref=e35] [cursor=pointer]
+          - generic "Elements" [ref=e36]:
+            - list [ref=e38]:
+              - listitem [ref=e39]:
+                - link "Text Box" [ref=e40] [cursor=pointer]:
+                  - /url: text-box.php
+              - listitem [ref=e41]:
+                - link "Check Box" [ref=e42] [cursor=pointer]:
+                  - /url: check-box.php
+              - listitem [ref=e43]:
+                - link "Radio Button" [ref=e44] [cursor=pointer]:
+                  - /url: radio-button.php
+              - listitem [ref=e45]:
+                - link "Web Tables" [ref=e46] [cursor=pointer]:
+                  - /url: webtables.php
+              - listitem [ref=e47]:
+                - link "Buttons" [ref=e48] [cursor=pointer]:
+                  - /url: buttons.php
+              - listitem [ref=e49]:
+                - link "Links" [ref=e50] [cursor=pointer]:
+                  - /url: links.php
+              - listitem [ref=e51]:
+                - link "Broken Links - Images" [ref=e52] [cursor=pointer]:
+                  - /url: broken-links.php
+              - listitem [ref=e53]:
+                - link "Upload and Download" [ref=e54] [cursor=pointer]:
+                  - /url: upload-download.php
+              - listitem [ref=e55]:
+                - link "Dynamic Properties" [ref=e56] [cursor=pointer]:
+                  - /url: dynamic-prop.php
+        - heading [level=2] [ref=e58]:
+          - button "Forms" [ref=e59] [cursor=pointer]
+        - heading [level=2] [ref=e61]:
+          - button "Alerts, Frames & Windows" [ref=e62] [cursor=pointer]
+        - heading [level=2] [ref=e64]:
+          - button "Widgets" [ref=e65] [cursor=pointer]
+        - heading [level=2] [ref=e69]:
+          - button "Interaction" [ref=e70] [cursor=pointer]
+      - generic [ref=e71]:
+        - heading "Check Box" [level=1] [ref=e72]
+        - list [ref=e74]:
+          - listitem [ref=e75]:
+            - text: +
+            - checkbox [ref=e76]
+            - text: Main Level 1 + +
+          - listitem [ref=e77]:
+            - text: +
+            - checkbox [ref=e78]
+            - text: Main Level 2 + +
